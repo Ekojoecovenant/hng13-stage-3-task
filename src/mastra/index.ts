@@ -16,4 +16,7 @@ export const mastra = new Mastra({
   observability: {
     default: { enabled: true }, // enables DefaultExporter for AI tracing
   },
+  bundler: {
+    externals: ["axios"]
+  }
 });
